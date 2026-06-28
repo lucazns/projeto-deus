@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color:#F6CF79;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+header{
+    background-color:#FF6816;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e50914;
+
+}
+nav ul{
+    list-style: none;
+    display: flex 
+}
+
+nav,ul,li{
+    margin-left: 20px
+}
+nav,ul,li,a{
+    color:black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+h3{
+    font-size: 25px;
+}
+.introducao{
+  text-align: center;  
+  margin-top: 30px;
+}
+.hermes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+.txt_hermes{
+    width: 60%;
+    text-align: center;
+}
+.hermes div{
+    width: 60%;
+}
+#selfie{
+    width: 100px;
+    height:120px ;
+    border: #FF6816 5px inset;
+    border-radius:70px;
+    margin: 20px auto;
+}
+table, th, td{
+    background-color:#FF6816;
+    border: 2px solid white;
+    border-collapse:collapse; 
+}
+.table {
+    position: static;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+table {
+    align-items: center; 
+    margin-top: 10px;  
+    font-size: 18px; 
+}
+.referencia_txt{
+    text-align: center;
+    margin-top: 20px;
+}
+#final_ref{
+    text-align: center;
+}
+#titulo_galeria{
+    text-align: center;
+    margin-top: 20px;
+}
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+}
+.galeria img{
+    border: solid 3px #FF6816 ;
+    width: 190px;
+    height: auto;
+    margin: 20px;
+}
+.rodape{
+    margin-top: 20px;
+}
+footer{
+    text-align: center;
+    margin: 20px;
+}
+.linha{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 40px;
+}
+.bloco{
+    width: 45%;
+}
+@media (max-width: 600px){
+    .linha{
+        flex-direction: column;
+    }
+    .bloco{
+        width: 90%;
+    }
+    .hermes{
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+    }
+    #selfie{
+        width: 120px;
+        height: 120px;
+        margin: auto;
+    }
+}
